@@ -5,7 +5,7 @@ from sqlalchemy.ext.asyncio import (
     async_sessionmaker,
     create_async_engine,
 )
-from ..config import settings
+from app.internal.config.config import settings
 
 from alembic.config import Config
 from alembic import command

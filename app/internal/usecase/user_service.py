@@ -1,9 +1,9 @@
-from app.core.db.models.user import User
+from app.internal.adapter.db.models.user import User
 from proto import user_pb2
 
-from app.core.db.repositories.user_repositories import SQLAlchemyUserRepository
-from app.gateway.services.iuser_service import IUserServiceImpl
-from app.kafka.repositories.kafka_repositories import KafkaRepository
+from app.internal.adapter.db.repositories.user_repositories import SQLAlchemyUserRepository
+
+from app.internal.adapter.kafka.repositories.kafka_repositories import KafkaRepository
 
 from app.gateway.utils.checks import (
     check_in_db,
@@ -14,7 +14,7 @@ from app.gateway.utils.convert import (
 )
 
 
-class UserServiceImpl(IUserServiceImpl):
+class UserServiceImpl():
     def __init__(self):
         self.repo = SQLAlchemyUserRepository()
         self.kf = KafkaRepository()

@@ -1,5 +1,5 @@
 from proto import user_post_pb2_grpc
-from app.post_service.services.post_service import PostServiceImpl
+from app.internal.usecase.post_service import PostServiceImpl
 
 
 class PostServicer(user_post_pb2_grpc.UserPostServicer):

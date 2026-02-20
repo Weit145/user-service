@@ -2,7 +2,7 @@ from contextlib import asynccontextmanager
 from typing import Union, List
 from aiokafka import AIOKafkaProducer, AIOKafkaConsumer
 from aiokafka.admin import AIOKafkaAdminClient
-from app.core.config import settings
+from app.internal.config.config import settings
 
 
 class KafkaHelper:

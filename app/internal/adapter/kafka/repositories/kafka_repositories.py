@@ -3,7 +3,7 @@ import asyncio
 from typing import Union, List
 from aiokafka.admin import NewTopic
 
-from app.kafka.kf_helper import kf_helper
+from app.internal.adapter.kafka.kf_helper import kf_helper
 
 
 class KafkaRepository:

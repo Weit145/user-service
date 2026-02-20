@@ -1,12 +1,11 @@
 from proto import user_post_pb2
 
-from app.core.db.repositories.user_repositories import SQLAlchemyUserRepository
-from app.post_service.services.ipost_service import IPostServiceImpl
+from app.internal.adapter.db.repositories.user_repositories import SQLAlchemyUserRepository
 
 from app.post_service.utils.checks import check_in_db
 
 
-class PostServiceImpl(IPostServiceImpl):
+class PostServiceImpl():
     def __init__(self):
         self.repo = SQLAlchemyUserRepository()
 

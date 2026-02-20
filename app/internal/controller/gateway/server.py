@@ -1,7 +1,7 @@
 import grpc
 from proto import user_pb2_grpc
 
-from app.gateway.gRPC.user_server import UserServicer
+from app.internal.controller.gateway.user_server import UserServicer
 
 async def serve():
     server = grpc.aio.server()

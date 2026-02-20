@@ -1,9 +1,9 @@
 import asyncio
 
-from app.kafka.repositories.kafka_repositories import KafkaRepository
-from app.gateway.gRPC.server import serve as serve_gateway
-from app.post_service.gRPC.server import serve as serve_post_service
-from app.core.db.db_hellper import db_helper
+from app.internal.adapter.kafka.repositories.kafka_repositories import KafkaRepository
+from app.internal.controller.gateway.server import serve as serve_gateway
+from app.internal.controller.post.server import serve as serve_post_service
+from app.internal.adapter.db.db_hellper import db_helper
 
 
 async def main():

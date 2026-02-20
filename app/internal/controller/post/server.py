@@ -2,7 +2,7 @@ import grpc
 from proto import user_post_pb2_grpc
 
 
-from app.post_service.gRPC.post_server import PostServicer
+from app.internal.controller.post.post_server import PostServicer
 
 
 async def serve():
